@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "io.github.johnsmalls22-rgb/backlinkmcp-server",
+  "description": "Backlink & authority MCP: domain authority, referring domains, link gap, toxic review queue - domain-level, not per-link URLs",
+  "repository": {
+    "url": "https://github.com/johnsmalls22-rgb/backlinkmcp-server",
+    "source": "github"
+  },
+  "version": "1.4.0",
+  "websiteUrl": "https://backlinkmcp.com/mcp-server-for-seo",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://backlinkmcp.com/api/mcp"
+    }
+  ]
+}
